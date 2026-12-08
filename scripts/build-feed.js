@@ -122,7 +122,7 @@ const feed = `<?xml version="1.0" encoding="UTF-8"?>
   <channel>
     <title>ABDITORY</title>
     <link>${xml(BASE)}</link>
-    <description>Custom-made gothic footwear and accessories, handmade in Tbilisi and shipped worldwide.</description>
+    <description>Custom-made gothic footwear and accessories, made by hand and shipped worldwide.</description>
 ${items}
   </channel>
 </rss>

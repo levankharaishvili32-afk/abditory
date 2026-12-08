@@ -3,7 +3,7 @@
   <channel>
     <title>ABDITORY</title>
     <link>https://levankharaishvili32-afk.github.io/abditory</link>
-    <description>Custom-made gothic footwear and accessories, handmade in Tbilisi and shipped worldwide.</description>
+    <description>Custom-made gothic footwear and accessories, made by hand and shipped worldwide.</description>
     <item>
       <g:id>ABD-001</g:id>
       <g:mpn>ABD-SH-001</g:mpn>
@@ -16,7 +16,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -38,7 +37,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -60,7 +58,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -82,7 +79,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -104,7 +100,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -126,7 +121,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>140.00 EUR</g:price>
-      <g:sale_price>112.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -148,7 +142,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -170,7 +163,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -192,7 +184,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -214,7 +205,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>155.00 EUR</g:price>
-      <g:sale_price>124.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -236,7 +226,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -258,7 +247,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -280,7 +268,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>165.00 EUR</g:price>
-      <g:sale_price>132.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -302,7 +289,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -324,7 +310,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>140.00 EUR</g:price>
-      <g:sale_price>112.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -346,7 +331,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -368,7 +352,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -390,7 +373,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -412,7 +394,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>110.00 EUR</g:price>
-      <g:sale_price>88.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -434,7 +415,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -456,7 +436,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -478,7 +457,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -500,7 +478,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -522,7 +499,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>155.00 EUR</g:price>
-      <g:sale_price>124.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -544,7 +520,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -566,7 +541,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -588,7 +562,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>150.00 EUR</g:price>
-      <g:sale_price>120.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -610,7 +583,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -632,7 +604,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>160.00 EUR</g:price>
-      <g:sale_price>128.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -654,7 +625,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -676,7 +646,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -698,7 +667,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sandals</g:product_type>
@@ -720,7 +688,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -742,7 +709,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Mules</g:product_type>
@@ -764,7 +730,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -786,7 +751,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sandals</g:product_type>
@@ -808,7 +772,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -830,7 +793,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Mules</g:product_type>
@@ -852,7 +814,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>120.00 EUR</g:price>
-      <g:sale_price>96.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Heels</g:product_type>
@@ -874,7 +835,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Slides</g:product_type>
@@ -896,7 +856,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>165.00 EUR</g:price>
-      <g:sale_price>132.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -918,7 +877,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -940,7 +898,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>155.00 EUR</g:price>
-      <g:sale_price>124.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -962,7 +919,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -984,7 +940,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>160.00 EUR</g:price>
-      <g:sale_price>128.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1006,7 +961,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1028,7 +982,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>130.00 EUR</g:price>
-      <g:sale_price>104.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Sneakers</g:product_type>
@@ -1050,7 +1003,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1072,7 +1024,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>140.00 EUR</g:price>
-      <g:sale_price>112.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1094,7 +1045,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Handbags, Wallets &amp; Cases &gt; Handbags</g:google_product_category>
       <g:product_type>Accessories &gt; Shoulder Bags</g:product_type>
@@ -1115,7 +1065,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Handbags, Wallets &amp; Cases &gt; Handbags</g:google_product_category>
       <g:product_type>Accessories &gt; Shoulder Bags</g:product_type>
@@ -1137,7 +1086,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Handbags, Wallets &amp; Cases &gt; Handbags</g:google_product_category>
       <g:product_type>Accessories &gt; Shoulder Bags</g:product_type>
@@ -1159,7 +1107,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Handbags, Wallets &amp; Cases &gt; Handbags</g:google_product_category>
       <g:product_type>Accessories &gt; Shoulder Bags</g:product_type>
@@ -1181,7 +1128,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Handbags, Wallets &amp; Cases &gt; Handbags</g:google_product_category>
       <g:product_type>Accessories &gt; Shoulder Bags</g:product_type>
@@ -1203,7 +1149,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1225,7 +1170,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1247,7 +1191,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>125.00 EUR</g:price>
-      <g:sale_price>100.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1269,7 +1212,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1291,7 +1233,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>115.00 EUR</g:price>
-      <g:sale_price>92.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1313,7 +1254,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>145.00 EUR</g:price>
-      <g:sale_price>116.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
@@ -1335,7 +1275,6 @@
       <g:availability>available for order</g:availability>
       <g:condition>new</g:condition>
       <g:price>135.00 EUR</g:price>
-      <g:sale_price>108.00 EUR</g:sale_price>
       <g:brand>ABDITORY</g:brand>
       <g:google_product_category>Apparel &amp; Accessories &gt; Shoes</g:google_product_category>
       <g:product_type>Shoes &gt; Platform Boots</g:product_type>
